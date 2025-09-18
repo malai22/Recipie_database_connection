@@ -1,0 +1,9 @@
+Flask>=2.2,<3.0
+
+# Optional database connectors (only needed for MySQL/PostgreSQL)
+# mysql-connector-python>=8.0.0  # Uncomment for MySQL support
+# psycopg2-binary>=2.9.0         # Uncomment for PostgreSQL support
+
+# JSON processing (already included in Python standard library)
+# json - built-in
+# sqlite3 - built-in (SQLite works out of the box)
